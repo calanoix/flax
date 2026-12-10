@@ -1,11 +1,19 @@
 <h1 align="center">
-  <img src="./assets/flax-logo.svg" alt="flax" width="200px">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/flax-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/flax-logo.svg">
+    <img alt="flax" src="assets/flax-logo.svg" width="200px">
+    </picture>
 </h1>
 
 A deshittified, debloated, streamlined Axe DevTools alternative. It runs `axe-core`, then gives you the results. That's it.
 
 <div align="center">
-  <img src="./assets/screenshot.png" alt="Screenshot of the flax user interface" width="600px">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/screenshot-light.png">
+    <img alt="flax" src="assets/screenshot-light.png" width="600px">
+    </picture>
 </div>
 
 ## Philosophy
@@ -21,11 +29,26 @@ A deshittified, debloated, streamlined Axe DevTools alternative. It runs `axe-co
   <a href="https://microsoftedge.microsoft.com/addons/detail/flax/gjlpjedpgkdikiioijmnhdaanmfbfmae" aria-label="Get it from Microsoft Edge" style="display: inline-block;"><img src="./assets/edge.png" height="50px" style="display: block;"></a>
 </p>
 
-### From source (Chromium-based)
-1. Clone this repository.
-2. Open Chrome/Brave/Edge/Chromium and navigate to `chrome://extensions/`, `brave://extensions/` or `edge://extensions/`.
+### From a GitHub release
+
+Download the latest version from the [Releases page](../../releases/latest).
+
+#### Chrome, Brave, Edge and other Chromium-based browsers
+
+1. Download `flax-x.y.z-chromium.zip` and unzip it.
+2. Navigate to `chrome://extensions/`, `brave://extensions/` or `edge://extensions/`.
 3. Enable **Developer mode**.
-4. Click **Load unpacked** and select the `src/` directory.
+4. Click **Load unpacked** and select the unzipped folder (the one containing `manifest.json`).
+
+#### Firefox
+
+1. Download `flax-x.y.z-firefox.zip`.
+2. Navigate to `about:debugging#/runtime/this-firefox`.
+3. Click **Load Temporary Add-on…** and select the downloaded `.zip` file.
+
+> [!NOTE]
+> Firefox removes temporary add-ons when the browser restarts. For a permanent install, use the Firefox Add-ons store version once it's available.
+
 
 ## Disclaimer
 This project is independently developed and is not affiliated with, sponsored by, or endorsed by Deque Systems.
