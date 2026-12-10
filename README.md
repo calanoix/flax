@@ -24,9 +24,9 @@ A deshittified, debloated, streamlined Axe DevTools alternative. It runs `axe-co
 ## Installation
 ### From your browser's extension store
 <p style="font-size: 0; line-height: 0; display: none;">
-  <a href="https://chromewebstore.google.com/detail/flax/bfcnogpndmoociaedcnmmanecajmkmnh" aria-label="Available in the Chrome Web Store" style="display: inline-block; margin-right: 10px;"><img src="./assets/chrome.png" height="50px" style="display: block;"></a>
-  <a href="https://addons.mozilla.org/en-CA/firefox/addon/flax/" aria-label="Get the add-on from Firefox" style="display: inline-block; margin-right: 10px;"><img src="./assets/firefox.png" height="50px" style="display: block;"></a>
-  <a href="https://microsoftedge.microsoft.com/addons/detail/flax/gjlpjedpgkdikiioijmnhdaanmfbfmae" aria-label="Get it from Microsoft Edge" style="display: inline-block;"><img src="./assets/edge.png" height="50px" style="display: block;"></a>
+  <a target="_blank" href="https://chromewebstore.google.com/detail/flax/bfcnogpndmoociaedcnmmanecajmkmnh" aria-label="Available in the Chrome Web Store (opens in a new tab)" style="display: inline-block; margin-right: 10px;"><img src="./assets/chrome.png" height="50px" style="display: block;"></a>
+  <a target="_blank" href="https://addons.mozilla.org/en-CA/firefox/addon/flax/" aria-label="Get the add-on from Firefox (opens in a new tab)" style="display: inline-block; margin-right: 10px;"><img src="./assets/firefox.png" height="50px" style="display: block;"></a>
+  <a target="_blank" href="https://microsoftedge.microsoft.com/addons/detail/flax/gjlpjedpgkdikiioijmnhdaanmfbfmae" aria-label="Get it from Microsoft Edge (opens in a new tab)" style="display: inline-block;"><img src="./assets/edge.png" height="50px" style="display: block;"></a>
 </p>
 
 ### From a GitHub release
